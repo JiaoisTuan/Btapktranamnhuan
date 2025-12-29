@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Tính năm nhuận</title>
+</head>
+<h2>Tính năm nhuận </h2>
+<lable>Năm:</lable>
+<input type="number" id="nam">
+<input type="button" onclick="Convert()" value="Chuyển đổi">
+<p id="result"></p>
+<script>
+    function Convert() {
+        let nam=Number(document.getElementById('nam').value);
+        if (nam % 400 ===0){
+            document.getElementById('result').innerHTML = `${nam} là năm nuận` ;
+            }else if( nam%4===0 ){
+            document.getElementById('result').innerHTML= `${nam} là năm nhuận `
+        } else {
+            document.getElementById("result").innerHTML= `${nam}  không phải năm nhuận`
+        }
+
+    }
+</script>
+<body>
+
+</body>
+</html>
